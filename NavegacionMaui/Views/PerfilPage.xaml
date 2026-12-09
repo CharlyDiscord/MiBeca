@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NavegacionMaui.Views.PerfilPage"
+             Title="Mi perfil"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{StaticResource BrandBackground}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+
+            
+            <VerticalStackLayout HorizontalOptions="Center" Spacing="10">
+                <Border WidthRequest="110"
+                        HeightRequest="110"
+                        HorizontalOptions="Center"
+                        BackgroundColor="{StaticResource Primary}"
+                        Stroke="{StaticResource BrandBorder}"
+                        StrokeThickness="2">
+                    <Border.StrokeShape>
+                        <Ellipse />
+                    </Border.StrokeShape>
+                    <Grid>
+                        <Label Text="{Binding Inicial}"
+                               IsVisible="{Binding SinFoto}"
+                               FontSize="44"
+                               FontAttributes="Bold"
+                               TextColor="{StaticResource PrimaryDarkText}"
+                               HorizontalOptions="Center"
+                               VerticalOptions="Center" />
+                        <Image Source="{Binding FotoSource}"
+                               IsVisible="{Binding TieneFoto}"
+                               Aspect="AspectFill" />
+                    </Grid>
+                </Border>
+
+                <Button Text="Cambiar foto"
+                        Command="{Binding CambiarFotoCommand}"
+                        FontSize="13"
+                        HeightRequest="38"
+                        Padding="16,0"
+                        HorizontalOptions="Center"
+                        BackgroundColor="{StaticResource Secondary}"
+                        TextColor="{StaticResource SecondaryDarkText}"
+                        CornerRadius="4" />
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="2">
+                <Label Text="{Binding Nombre}"
+                       FontSize="22"
+                       FontAttributes="Bold"
+                       HorizontalTextAlignment="Center"
+                       TextColor="{StaticResource BrandInk}" />
+                <Label Text="{Binding Correo}"
+                       FontSize="14"
+                       HorizontalTextAlignment="Center"
+                       TextColor="{StaticResource BrandMuted}" />
+                <Label Text="{Binding Rol}"
+                       FontSize="12"
+                       FontAttributes="Bold"
+                       HorizontalTextAlignment="Center"
+                       TextColor="{StaticResource PrimaryDark}" />
+                <Label Text="{Binding TotalSolicitudes, StringFormat='Solicitudes enviadas: {0}'}"
+                       FontSize="13"
+                       HorizontalTextAlignment="Center"
+                       TextColor="{StaticResource BrandMuted}" />
+            </VerticalStackLayout>
+
+            <BoxView HeightRequest="1" Color="{StaticResource BrandBorder}" />
+
+            <Label Text="Editar perfil"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource BrandInk}" />
+
+            <Label Text="Nombre completo"
+                   FontSize="14"
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource BrandInk}" />
+            <Entry Text="{Binding Nombre}"
+                   TextColor="{StaticResource BrandInk}"
+                   BackgroundColor="{StaticResource BrandSurface}" />
+
+            <Label Text="Nueva contraseña (opcional)"
+                   FontSize="14"
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource BrandInk}" />
+            <Entry Text="{Binding NuevaContrasena}"
+                   Placeholder="123"
+                   IsPassword="True"
+                   TextColor="{StaticResource BrandInk}"
+                   BackgroundColor="{StaticResource BrandSurface}" />
+
+            <Button Text="Guardar cambios"
+                    Command="{Binding GuardarCommand}"
+                    BackgroundColor="{StaticResource Primary}"
+                    TextColor="{StaticResource PrimaryDarkText}"
+                    CornerRadius="4" />
+
+            <Button Text="Cerrar sesión"
+                    Command="{Binding CerrarSesionCommand}"
+                    BackgroundColor="{StaticResource Secondary}"
+                    TextColor="{StaticResource SecondaryDarkText}"
+                    CornerRadius="4" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NavegacionMaui.Views.AdminPanelPage"
+             Title="Panel de Administración"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{StaticResource BrandBackground}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+
+            <Grid ColumnDefinitions="*,Auto">
+                <VerticalStackLayout Grid.Column="0">
+                    <Label Text="Gestión de Convocatorias"
+                           FontSize="24"
+                           FontAttributes="Bold"
+                           TextColor="{StaticResource BrandInk}" />
+                    <Label Text="Administra publicaciones, formularios y solicitudes"
+                           FontSize="13"
+                           TextColor="{StaticResource BrandMuted}" />
+                </VerticalStackLayout>
+
+                <Button Grid.Column="1"
+                        Text="Salir"
+                        FontSize="12"
+                        HeightRequest="36"
+                        BackgroundColor="{StaticResource Secondary}"
+                        TextColor="{StaticResource SecondaryDarkText}"
+                        CornerRadius="4"
+                        Clicked="OnCerrarSesionClicked" />
+            </Grid>
+
+            <BoxView HeightRequest="1" Color="{StaticResource BrandBorder}" />
+
+            
+            <Button Text="+ Nueva convocatoria"
+                    BackgroundColor="{StaticResource Primary}"
+                    TextColor="{StaticResource PrimaryDarkText}"
+                    CornerRadius="4"
+                    Clicked="OnNuevaConvocatoriaClicked" />
+
+            <Label Text="Convocatorias registradas"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource BrandInk}"
+                   Margin="0,6,0,0" />
+
+            
+            <VerticalStackLayout x:Name="AdminConvocatoriasContainer" Spacing="14" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

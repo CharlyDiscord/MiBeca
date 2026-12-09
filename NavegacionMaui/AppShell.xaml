@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Shell
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:NavegacionMaui.Views"
+    x:Class="NavegacionMaui.AppShell"
+    FlyoutBehavior="Disabled"
+    Shell.TabBarBackgroundColor="{StaticResource BrandSurface}"
+    Shell.TabBarForegroundColor="{StaticResource PrimaryDark}"
+    Shell.TabBarTitleColor="{StaticResource PrimaryDark}"
+    Shell.TabBarUnselectedColor="{StaticResource BrandMuted}">
+
+    <ShellContent
+        Title="Acceso"
+        Route="login"
+        ContentTemplate="{DataTemplate views:LoginPage}" />
+
+    <TabBar Route="principal">
+        <ShellContent
+            Title="Inicio"
+            Route="inicio"
+            ContentTemplate="{DataTemplate views:InicioPage}" />
+
+        <ShellContent
+            Title="Explorar"
+            Route="explorar"
+            ContentTemplate="{DataTemplate views:ExplorarPage}" />
+
+        <ShellContent
+            Title="Perfil"
+            Route="perfil"
+            ContentTemplate="{DataTemplate views:PerfilPage}" />
+    </TabBar>
+</Shell>

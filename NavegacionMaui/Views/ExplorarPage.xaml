@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:NavegacionMaui.ViewModels"
+             x:Class="NavegacionMaui.Views.ExplorarPage"
+             Title="Explorar becas"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{StaticResource BrandBackground}">
+
+    <Grid RowDefinitions="Auto,Auto,Auto,Auto,*" Padding="20,20,20,0" RowSpacing="10">
+
+        <SearchBar Grid.Row="0"
+                   Placeholder="Buscar por nombre, folio o área..."
+                   Text="{Binding TextoBusqueda}"
+                   TextColor="{StaticResource BrandInk}"
+                   PlaceholderColor="{StaticResource BrandMuted}" />
+
+        <Picker Grid.Row="1"
+                Title="Filtrar por área"
+                ItemsSource="{Binding Areas}"
+                SelectedItem="{Binding AreaSeleccionada}"
+                TextColor="{StaticResource BrandInk}"
+                BackgroundColor="{StaticResource BrandSurface}" />
+
+        <Grid Grid.Row="2" ColumnDefinitions="*,*" ColumnSpacing="10">
+            <Picker Grid.Column="0"
+                    Title="Tipo de beca"
+                    ItemsSource="{Binding Tipos}"
+                    SelectedItem="{Binding TipoSeleccionado}"
+                    TextColor="{StaticResource BrandInk}"
+                    BackgroundColor="{StaticResource BrandSurface}" />
+            <Picker Grid.Column="1"
+                    Title="Estatus"
+                    ItemsSource="{Binding Estatuses}"
+                    SelectedItem="{Binding EstatusSeleccionado}"
+                    TextColor="{StaticResource BrandInk}"
+                    BackgroundColor="{StaticResource BrandSurface}" />
+        </Grid>
+
+        <Label Grid.Row="3"
+               Text="{Binding Resumen}"
+               FontSize="13"
+               TextColor="{StaticResource BrandMuted}" />
+
+        <CollectionView Grid.Row="4"
+                        ItemsSource="{Binding Resultados}"
+                        SelectionMode="None">
+
+            <CollectionView.EmptyView>
+                <Label Text="No se encontraron becas con esos filtros."
+                       HorizontalTextAlignment="Center"
+                       Margin="0,30,0,0"
+                       FontSize="14"
+                       TextColor="{StaticResource BrandMuted}" />
+            </CollectionView.EmptyView>
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border Margin="0,0,0,14"
+                            Padding="14"
+                            BackgroundColor="{StaticResource BrandSurface}"
+                            Stroke="{StaticResource BrandBorder}"
+                            StrokeThickness="1">
+                        <Border.StrokeShape>
+                            <RoundRectangle CornerRadius="4" />
+                        </Border.StrokeShape>
+
+                        <VerticalStackLayout Spacing="8">
+                            <Label Text="{Binding Folio}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource PrimaryDark}" />
+
+                            <Label Text="{Binding Titulo}"
+                                   FontSize="18"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource BrandInk}" />
+
+                            <HorizontalStackLayout Spacing="10">
+                                <Label Text="{Binding TipoTexto}"
+                                       FontSize="12"
+                                       FontAttributes="Bold"
+                                       TextColor="{StaticResource PrimaryDark}" />
+                                <Label Text="•" FontSize="12" TextColor="{StaticResource BrandMuted}" />
+                                <Label Text="{Binding EstatusTexto}"
+                                       FontSize="12"
+                                       FontAttributes="Bold"
+                                       TextColor="#2E7D32">
+                                    <Label.Triggers>
+                                        <DataTrigger TargetType="Label"
+                                                     Binding="{Binding EstaActiva}"
+                                                     Value="False">
+                                            <Setter Property="TextColor" Value="#B3261E" />
+                                        </DataTrigger>
+                                    </Label.Triggers>
+                                </Label>
+                            </HorizontalStackLayout>
+
+                            <Label Text="{Binding Area, StringFormat='Área: {0}'}"
+                                   FontSize="14"
+                                   TextColor="{StaticResource BrandInk}" />
+                            <Label Text="{Binding Monto, StringFormat='Monto: {0}'}"
+                                   FontSize="14"
+                                   TextColor="{StaticResource BrandInk}" />
+                            <Label Text="{Binding FechaCierre, StringFormat='Cierre: {0:dd/MM/yyyy}'}"
+                                   FontSize="13"
+                                   TextColor="{StaticResource BrandMuted}" />
+
+                            <Grid ColumnDefinitions="*,*" ColumnSpacing="10" Margin="0,6,0,0">
+                                <Button Grid.Column="0"
+                                        Text="Detalles y avisos"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:ExplorarViewModel}}, Path=VerDetallesCommand}"
+                                        CommandParameter="{Binding .}"
+                                        BackgroundColor="{StaticResource Secondary}"
+                                        TextColor="{StaticResource SecondaryDarkText}"
+                                        CornerRadius="4" />
+                                <Button Grid.Column="1"
+                                        Text="Unirse"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:ExplorarViewModel}}, Path=UnirseCommand}"
+                                        CommandParameter="{Binding .}"
+                                        BackgroundColor="{StaticResource Primary}"
+                                        TextColor="{StaticResource PrimaryDarkText}"
+                                        CornerRadius="4" />
+                            </Grid>
+                        </VerticalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>

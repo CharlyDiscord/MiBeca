@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NavegacionMaui.Views.InscripcionPage"
+             Title="Solicitud de Inscripción"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{StaticResource BrandBackground}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+            <Label x:Name="FolioLabel"
+                   FontSize="12"
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource PrimaryDark}" />
+            <Label x:Name="TituloBecaLabel"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource BrandInk}" />
+
+         
+            <VerticalStackLayout Spacing="8" Margin="0,4,0,0">
+
+               
+                <Grid ColumnDefinitions="Auto,*,Auto,*,Auto" VerticalOptions="Center">
+                    <Border x:Name="Paso1Circulo"
+                            Grid.Column="0"
+                            WidthRequest="36"
+                            HeightRequest="36"
+                            BackgroundColor="{StaticResource PrimaryDark}"
+                            Stroke="{StaticResource Primary}"
+                            StrokeThickness="2">
+                        <Border.StrokeShape>
+                            <Ellipse />
+                        </Border.StrokeShape>
+                        <Label x:Name="Paso1Numero"
+                               Text="1"
+                               FontAttributes="Bold"
+                               TextColor="{StaticResource PrimaryDarkText}"
+                               HorizontalOptions="Center"
+                               VerticalOptions="Center" />
+                    </Border>
+
+                    <BoxView x:Name="Linea1"
+                             Grid.Column="1"
+                             HeightRequest="3"
+                             Margin="6,0"
+                             VerticalOptions="Center"
+                             Color="{StaticResource BrandBorder}" />
+
+                    <Border x:Name="Paso2Circulo"
+                            Grid.Column="2"
+                            WidthRequest="36"
+                            HeightRequest="36"
+                            BackgroundColor="{StaticResource BrandSurface}"
+                            Stroke="{StaticResource BrandBorder}"
+                            StrokeThickness="2">
+                        <Border.StrokeShape>
+                            <Ellipse />
+                        </Border.StrokeShape>
+                        <Label x:Name="Paso2Numero"
+                               Text="2"
+                               FontAttributes="Bold"
+                               TextColor="{StaticResource BrandMuted}"
+                               HorizontalOptions="Center"
+                               VerticalOptions="Center" />
+                    </Border>
+
+                    <BoxView x:Name="Linea2"
+                             Grid.Column="3"
+                             HeightRequest="3"
+                             Margin="6,0"
+                             VerticalOptions="Center"
+                             Color="{StaticResource BrandBorder}" />
+
+                    <Border x:Name="Paso3Circulo"
+                            Grid.Column="4"
+                            WidthRequest="36"
+                            HeightRequest="36"
+                            BackgroundColor="{StaticResource BrandSurface}"
+                            Stroke="{StaticResource BrandBorder}"
+                            StrokeThickness="2">
+                        <Border.StrokeShape>
+                            <Ellipse />
+                        </Border.StrokeShape>
+                        <Label x:Name="Paso3Numero"
+                               Text="3"
+                               FontAttributes="Bold"
+                               TextColor="{StaticResource BrandMuted}"
+                               HorizontalOptions="Center"
+                               VerticalOptions="Center" />
+                    </Border>
+                </Grid>
+
+                
+                <Grid ColumnDefinitions="*,*,*">
+                    <Label x:Name="Paso1Texto"
+                           Grid.Column="0"
+                           Text="Datos"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Start"
+                           TextColor="{StaticResource PrimaryDark}" />
+                    <Label x:Name="Paso2Texto"
+                           Grid.Column="1"
+                           Text="Documentos"
+                           FontSize="12"
+                           HorizontalOptions="Center"
+                           TextColor="{StaticResource BrandMuted}" />
+                    <Label x:Name="Paso3Texto"
+                           Grid.Column="2"
+                           Text="Revisión"
+                           FontSize="12"
+                           HorizontalOptions="End"
+                           TextColor="{StaticResource BrandMuted}" />
+                </Grid>
+
+                
+                <ProgressBar x:Name="BarraProgreso"
+                             Progress="0.33"
+                             Margin="0,6,0,0"
+                             ProgressColor="{StaticResource Primary}" />
+
+                <Grid ColumnDefinitions="*,Auto">
+                    <Label x:Name="EtapaTituloLabel"
+                           FontSize="15"
+                           FontAttributes="Bold"
+                           TextColor="{StaticResource BrandInk}" />
+                    <Label x:Name="PorcentajeLabel"
+                           Grid.Column="1"
+                           FontSize="13"
+                           VerticalOptions="Center"
+                           TextColor="{StaticResource BrandMuted}" />
+                </Grid>
+            </VerticalStackLayout>
+
+            <BoxView HeightRequest="1" Color="{StaticResource BrandBorder}" />
+
+          
+            <Frame Padding="16"
+                   BackgroundColor="{StaticResource BrandSurface}"
+                   BorderColor="{StaticResource BrandBorder}"
+                   CornerRadius="4"
+                   HasShadow="False">
+                <VerticalStackLayout x:Name="CamposContainer" Spacing="14" />
+            </Frame>
+
+         
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+                <Button x:Name="BtnAnterior"
+                        Grid.Column="0"
+                        Text="Anterior"
+                        BackgroundColor="{StaticResource Secondary}"
+                        TextColor="{StaticResource SecondaryDarkText}"
+                        CornerRadius="4"
+                        IsVisible="False"
+                        Clicked="OnAnteriorClicked" />
+
+                <Button x:Name="BtnSiguiente"
+                        Grid.Column="1"
+                        Text="Siguiente"
+                        BackgroundColor="{StaticResource Primary}"
+                        TextColor="{StaticResource PrimaryDarkText}"
+                        CornerRadius="4"
+                        Clicked="OnSiguienteClicked" />
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage> 

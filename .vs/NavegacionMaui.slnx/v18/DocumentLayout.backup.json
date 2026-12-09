@@ -1,0 +1,564 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\perfilpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\perfilpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\perfilpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\perfilpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\inscripcionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\inscripcionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\inscripcionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\inscripcionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\iniciopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\iniciopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\iniciopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\iniciopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\informacionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\informacionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\informacionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\informacionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\explorarpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\explorarpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\explorarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\explorarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\configurarformulariopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\configurarformulariopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\configurarformulariopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\configurarformulariopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\adminpanelpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\adminpanelpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\views\\adminpanelpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\views\\adminpanelpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\viewmodels\\perfilviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\viewmodels\\perfilviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\viewmodels\\inicioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\viewmodels\\inicioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\viewmodels\\explorarviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\viewmodels\\explorarviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\viewmodels\\convocatoriasviewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\viewmodels\\convocatoriasviewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\services\\becaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\services\\becaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|c:\\users\\charlysayan\\downloads\\navegacionmaui-master\\navegacionmaui\\models\\becamodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2831FBF9-7FB3-B3B4-5248-40565D406D80}|NavegacionMaui\\NavegacionMaui.csproj|solutionrelative:navegacionmaui\\models\\becamodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\MauiProgram.cs",
+              "RelativeToolTip": "NavegacionMaui\\MauiProgram.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:55:02.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\MainPage.xaml.cs",
+              "RelativeToolTip": "NavegacionMaui\\MainPage.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:54:53.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\MainPage.xaml",
+              "RelativeDocumentMoniker": "NavegacionMaui\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\MainPage.xaml",
+              "RelativeToolTip": "NavegacionMaui\\MainPage.xaml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T02:54:47.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\AppShell.xaml.cs",
+              "RelativeToolTip": "NavegacionMaui\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:54:42.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\AppShell.xaml",
+              "RelativeDocumentMoniker": "NavegacionMaui\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\AppShell.xaml",
+              "RelativeToolTip": "NavegacionMaui\\AppShell.xaml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T02:54:37.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\App.xaml.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\App.xaml.cs",
+              "RelativeToolTip": "NavegacionMaui\\App.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:54:33.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PerfilPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\PerfilPage.xaml.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\PerfilPage.xaml.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\PerfilPage.xaml.cs",
+              "RelativeToolTip": "NavegacionMaui\\Views\\PerfilPage.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:54:22.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\App.xaml",
+              "RelativeDocumentMoniker": "NavegacionMaui\\App.xaml",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\App.xaml",
+              "RelativeToolTip": "NavegacionMaui\\App.xaml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T02:54:21.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PerfilPage.xaml",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\PerfilPage.xaml",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\PerfilPage.xaml",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\PerfilPage.xaml*",
+              "RelativeToolTip": "NavegacionMaui\\Views\\PerfilPage.xaml*",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAAFgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T02:54:02.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\LoginPage.xaml.cs",
+              "RelativeToolTip": "NavegacionMaui\\Views\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:53:56.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "NavegacionMaui\\Views\\LoginPage.xaml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T02:53:49.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InscripcionPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\InscripcionPage.xaml.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\InscripcionPage.xaml.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\InscripcionPage.xaml.cs",
+              "RelativeToolTip": "NavegacionMaui\\Views\\InscripcionPage.xaml.cs",
+              "ViewState": "AgIAAMoBAAAAAAAAAAAwwFoBAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:52:33.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InicioPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\InicioPage.xaml.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\InicioPage.xaml.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\InicioPage.xaml.cs",
+              "RelativeToolTip": "NavegacionMaui\\Views\\InicioPage.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:52:00.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "InicioPage.xaml",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\InicioPage.xaml",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\InicioPage.xaml",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\InicioPage.xaml",
+              "RelativeToolTip": "NavegacionMaui\\Views\\InicioPage.xaml",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T02:51:52.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "InformacionPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\InformacionPage.xaml.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\InformacionPage.xaml.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\InformacionPage.xaml.cs",
+              "RelativeToolTip": "NavegacionMaui\\Views\\InformacionPage.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:51:47.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InformacionPage.xaml",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\InformacionPage.xaml",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\InformacionPage.xaml",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\InformacionPage.xaml",
+              "RelativeToolTip": "NavegacionMaui\\Views\\InformacionPage.xaml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T02:51:42.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ExplorarPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\ExplorarPage.xaml.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\ExplorarPage.xaml.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\ExplorarPage.xaml.cs",
+              "RelativeToolTip": "NavegacionMaui\\Views\\ExplorarPage.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:51:38.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ExplorarPage.xaml",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\ExplorarPage.xaml",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\ExplorarPage.xaml",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\ExplorarPage.xaml",
+              "RelativeToolTip": "NavegacionMaui\\Views\\ExplorarPage.xaml",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T02:51:31.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ConfigurarFormularioPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\ConfigurarFormularioPage.xaml.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\ConfigurarFormularioPage.xaml.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\ConfigurarFormularioPage.xaml.cs",
+              "RelativeToolTip": "NavegacionMaui\\Views\\ConfigurarFormularioPage.xaml.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:51:21.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ConfigurarFormularioPage.xaml",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\ConfigurarFormularioPage.xaml",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\ConfigurarFormularioPage.xaml",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\ConfigurarFormularioPage.xaml",
+              "RelativeToolTip": "NavegacionMaui\\Views\\ConfigurarFormularioPage.xaml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T02:51:15.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AdminPanelPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\AdminPanelPage.xaml.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\AdminPanelPage.xaml.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\AdminPanelPage.xaml.cs",
+              "RelativeToolTip": "NavegacionMaui\\Views\\AdminPanelPage.xaml.cs",
+              "ViewState": "AgIAACkBAAAAAAAAAAAAAK8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:50:48.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AdminPanelPage.xaml",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\AdminPanelPage.xaml",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\AdminPanelPage.xaml",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\AdminPanelPage.xaml",
+              "RelativeToolTip": "NavegacionMaui\\Views\\AdminPanelPage.xaml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAC8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T02:50:30.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PerfilViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\ViewModels\\PerfilViewModel.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\ViewModels\\PerfilViewModel.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\ViewModels\\PerfilViewModel.cs",
+              "RelativeToolTip": "NavegacionMaui\\ViewModels\\PerfilViewModel.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAgwGQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:50:05.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "NavegacionMaui\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:50:00.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "InicioViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\ViewModels\\InicioViewModel.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\ViewModels\\InicioViewModel.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\ViewModels\\InicioViewModel.cs",
+              "RelativeToolTip": "NavegacionMaui\\ViewModels\\InicioViewModel.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:49:48.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ExplorarViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\ViewModels\\ExplorarViewModel.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\ViewModels\\ExplorarViewModel.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\ViewModels\\ExplorarViewModel.cs",
+              "RelativeToolTip": "NavegacionMaui\\ViewModels\\ExplorarViewModel.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:49:28.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ConvocatoriasViewModelBase.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\ViewModels\\ConvocatoriasViewModelBase.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\ViewModels\\ConvocatoriasViewModelBase.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\ViewModels\\ConvocatoriasViewModelBase.cs",
+              "RelativeToolTip": "NavegacionMaui\\ViewModels\\ConvocatoriasViewModelBase.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:49:18.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BecaService.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Services\\BecaService.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Services\\BecaService.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Services\\BecaService.cs",
+              "RelativeToolTip": "NavegacionMaui\\Services\\BecaService.cs",
+              "ViewState": "AgIAAIABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:48:57.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MainApplication.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Platforms\\Android\\MainApplication.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Platforms\\Android\\MainApplication.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Platforms\\Android\\MainApplication.cs",
+              "RelativeToolTip": "NavegacionMaui\\Platforms\\Android\\MainApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:48:53.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MainActivity.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Platforms\\Android\\MainActivity.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Platforms\\Android\\MainActivity.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Platforms\\Android\\MainActivity.cs",
+              "RelativeToolTip": "NavegacionMaui\\Platforms\\Android\\MainActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:48:51.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BecaModels.cs",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Models\\BecaModels.cs",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Models\\BecaModels.cs",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Models\\BecaModels.cs",
+              "RelativeToolTip": "NavegacionMaui\\Models\\BecaModels.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:48:41.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InscripcionPage.xaml",
+              "DocumentMoniker": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\InscripcionPage.xaml",
+              "RelativeDocumentMoniker": "NavegacionMaui\\Views\\InscripcionPage.xaml",
+              "ToolTip": "C:\\Users\\CharlySayan\\Downloads\\NavegacionMaui-master\\NavegacionMaui\\Views\\InscripcionPage.xaml",
+              "RelativeToolTip": "NavegacionMaui\\Views\\InscripcionPage.xaml",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAAAJIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T02:00:20.243Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

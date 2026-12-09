@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NavegacionMaui.Views.LoginPage"
+             Title="Acceso al Sistema"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{StaticResource BrandBackground}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="18" VerticalOptions="Center">
+            <Label Text="{Binding Titulo}"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource BrandInk}" />
+            <Label Text="{Binding Subtitulo}"
+                   FontSize="14"
+                   TextColor="{StaticResource BrandMuted}" />
+
+            <BoxView HeightRequest="1" Color="{StaticResource BrandBorder}" />
+
+            <Frame Padding="16"
+                   BackgroundColor="{StaticResource BrandSurface}"
+                   BorderColor="{StaticResource BrandBorder}"
+                   CornerRadius="4"
+                   HasShadow="False">
+                <VerticalStackLayout Spacing="14">
+
+                    <VerticalStackLayout IsVisible="{Binding EsModoRegistro}" Spacing="10">
+                        <Label Text="Nombre completo"
+                               FontSize="14"
+                               FontAttributes="Bold"
+                               TextColor="{StaticResource BrandInk}" />
+                        <Entry Text="{Binding Nombre}"
+                               Placeholder="Ej. Juan Pérez"
+                               TextColor="{StaticResource BrandInk}"
+                               BackgroundColor="{StaticResource BrandBackground}" />
+
+                        <Label Text="Tipo de cuenta (Rol)"
+                               FontSize="14"
+                               FontAttributes="Bold"
+                               TextColor="{StaticResource BrandInk}" />
+                        <Picker Title="Selecciona el rol"
+                                ItemsSource="{Binding Roles}"
+                                SelectedItem="{Binding RolSeleccionado}"
+                                TextColor="{StaticResource BrandInk}"
+                                BackgroundColor="{StaticResource BrandBackground}" />
+                    </VerticalStackLayout>
+
+                    <Label Text="Correo electrónico"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="{StaticResource BrandInk}" />
+                    <Entry Text="{Binding Correo}"
+                           Placeholder="correo@mibeca.gob.mx"
+                           Keyboard="Email"
+                           TextColor="{StaticResource BrandInk}"
+                           BackgroundColor="{StaticResource BrandBackground}" />
+
+                    <Label Text="Contraseña"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="{StaticResource BrandInk}" />
+                    <Entry Text="{Binding Contrasena}"
+                           Placeholder="••••••"
+                           IsPassword="True"
+                           TextColor="{StaticResource BrandInk}"
+                           BackgroundColor="{StaticResource BrandBackground}" />
+
+                    <Button Text="{Binding TextoAccion}"
+                            Command="{Binding AccionPrincipalCommand}"
+                            BackgroundColor="{StaticResource Primary}"
+                            TextColor="{StaticResource PrimaryDarkText}"
+                            CornerRadius="4" />
+
+                    <Button Text="{Binding TextoCambiarModo}"
+                            Command="{Binding CambiarModoCommand}"
+                            BackgroundColor="Transparent"
+                            TextColor="{StaticResource BrandInk}"
+                            FontAttributes="Bold" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Label Text="Cuentas iniciales: admin@mibeca.gob.mx / 123  |  alumno@mibeca.gob.mx / 123"
+                   FontSize="12"
+                   HorizontalTextAlignment="Center"
+                   TextColor="{StaticResource BrandMuted}" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

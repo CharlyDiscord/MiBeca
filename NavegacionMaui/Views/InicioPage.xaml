@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:NavegacionMaui.ViewModels"
+             x:Class="NavegacionMaui.Views.InicioPage"
+             Title="Mi Beca"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{StaticResource BrandBackground}">
+
+    <CollectionView ItemsSource="{Binding Convocatorias}"
+                    SelectionMode="None"
+                    Margin="20,0">
+
+        <CollectionView.Header>
+            <VerticalStackLayout Spacing="8" Padding="0,20,0,12">
+                <Image Source="mibeca_logo.png"
+                       HeightRequest="70"
+                       HorizontalOptions="Start"
+                       Aspect="AspectFit"
+                       SemanticProperties.Description="Logo de Mi Beca" />
+
+                <Label Text="{Binding Saludo}"
+                       FontSize="16"
+                       TextColor="{StaticResource BrandMuted}" />
+
+                <BoxView HeightRequest="1" Color="{StaticResource BrandBorder}" Margin="0,6,0,6" />
+
+                <Label Text="Anuncios destacados"
+                       FontSize="20"
+                       FontAttributes="Bold"
+                       TextColor="{StaticResource BrandInk}" />
+
+                <Label Text="No hay becas activas en este momento."
+                       IsVisible="{Binding SinConvocatorias}"
+                       FontSize="14"
+                       TextColor="{StaticResource BrandMuted}" />
+            </VerticalStackLayout>
+        </CollectionView.Header>
+
+        <CollectionView.ItemTemplate>
+            <DataTemplate>
+                <Border Margin="0,0,0,14"
+                        Padding="0"
+                        BackgroundColor="{StaticResource BrandSurface}"
+                        Stroke="{StaticResource BrandBorder}"
+                        StrokeThickness="1">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="8" />
+                    </Border.StrokeShape>
+
+                    <Grid ColumnDefinitions="8,*">
+                        <BoxView Grid.Column="0" Color="{StaticResource Primary}" />
+
+                        <VerticalStackLayout Grid.Column="1" Padding="14" Spacing="6">
+                            <Grid ColumnDefinitions="*,Auto">
+                                <Label Text="ANUNCIO"
+                                       FontSize="11"
+                                       FontAttributes="Bold"
+                                       TextColor="{StaticResource PrimaryDark}" />
+                                <Label Grid.Column="1"
+                                       Text="{Binding TipoTexto}"
+                                       FontSize="11"
+                                       TextColor="{StaticResource BrandMuted}" />
+                            </Grid>
+
+                            <Label Text="{Binding Titulo}"
+                                   FontSize="19"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource BrandInk}" />
+
+                            <Label Text="{Binding Descripcion}"
+                                   FontSize="14"
+                                   MaxLines="2"
+                                   LineBreakMode="TailTruncation"
+                                   TextColor="{StaticResource BrandMuted}" />
+
+                            <Label Text="{Binding Monto}"
+                                   FontSize="15"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource PrimaryDark}" />
+
+                            <Label Text="{Binding FechaCierre, StringFormat='Cierra el {0:dd/MM/yyyy}'}"
+                                   FontSize="12"
+                                   TextColor="{StaticResource BrandMuted}" />
+
+                            <Button Text="Ver detalles"
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type vm:InicioViewModel}}, Path=VerDetallesCommand}"
+                                    CommandParameter="{Binding .}"
+                                    Margin="0,6,0,0"
+                                    BackgroundColor="{StaticResource Primary}"
+                                    TextColor="{StaticResource PrimaryDarkText}"
+                                    CornerRadius="4" />
+                        </VerticalStackLayout>
+                    </Grid>
+                </Border>
+            </DataTemplate>
+        </CollectionView.ItemTemplate>
+
+        <CollectionView.Footer>
+            <Button Text="Ver todas las becas"
+                    Command="{Binding IrAExplorarCommand}"
+                    Margin="0,0,0,24"
+                    BackgroundColor="{StaticResource Secondary}"
+                    TextColor="{StaticResource SecondaryDarkText}"
+                    CornerRadius="4" />
+        </CollectionView.Footer>
+    </CollectionView>
+</ContentPage>

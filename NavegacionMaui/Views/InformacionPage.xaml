@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NavegacionMaui.Views.InformacionPage"
+             Title="Información"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{StaticResource BrandBackground}">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+            <Button Text="&lt; Regresar" Clicked="OnRegresarClicked" HorizontalOptions="Start" />
+            <Label Text="Información de la beca" FontSize="24" FontAttributes="Bold" />
+
+            <Frame Padding="14" BorderColor="{StaticResource BrandBorder}" CornerRadius="4" HasShadow="False">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Beca Impulso Digital" FontSize="20" FontAttributes="Bold" />
+                    <Label Text="Área: Tecnología" />
+                    <Label Text="Nivel: Inicial" />
+                    <Label Text="Monto: 5000 pesos" />
+                    <Label Text="Apoyo: Beca económica" />
+                    <Label Text="Fecha de cierre: 30 de junio de 2025" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Label Text="Descripción" FontSize="20" FontAttributes="Bold" />
+            <Label Text="Apoyo económico para estudiantes interesados en continuar su formación en el área digital. Esta información es solamente visual por ahora." FontSize="14" />
+
+            <Button Text="Unirse a esta beca" Clicked="OnUnirseClicked" />
+            <Label Text="El formulario de inscripción se agregará después." FontSize="13" TextColor="Gray" HorizontalOptions="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

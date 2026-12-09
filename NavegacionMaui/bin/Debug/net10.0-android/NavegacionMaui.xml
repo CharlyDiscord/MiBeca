@@ -1,0 +1,347 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NavegacionMaui</name>
+    </assembly>
+    <members>
+        <member name="T:NavegacionMaui.ViewModels.ConvocatoriasViewModelBase">
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="F:NavegacionMaui.ViewModels.ConvocatoriasViewModelBase.verDetallesCommand">
+            <summary>The backing field for <see cref="P:NavegacionMaui.ViewModels.ConvocatoriasViewModelBase.VerDetallesCommand"/>.</summary>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.ConvocatoriasViewModelBase.VerDetallesCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:NavegacionMaui.ViewModels.ConvocatoriasViewModelBase.VerDetallesAsync(NavegacionMaui.Models.Convocatoria)"/>.</summary>
+        </member>
+        <member name="F:NavegacionMaui.ViewModels.ConvocatoriasViewModelBase.unirseCommand">
+            <summary>The backing field for <see cref="P:NavegacionMaui.ViewModels.ConvocatoriasViewModelBase.UnirseCommand"/>.</summary>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.ConvocatoriasViewModelBase.UnirseCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:NavegacionMaui.ViewModels.ConvocatoriasViewModelBase.UnirseAsync(NavegacionMaui.Models.Convocatoria)"/>.</summary>
+        </member>
+        <member name="T:NavegacionMaui.ViewModels.ExplorarViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.ExplorarViewModel.TextoBusqueda">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.ExplorarViewModel.textoBusqueda"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.ExplorarViewModel.AreaSeleccionada">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.ExplorarViewModel.areaSeleccionada"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.ExplorarViewModel.TipoSeleccionado">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.ExplorarViewModel.tipoSeleccionado"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.ExplorarViewModel.EstatusSeleccionado">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.ExplorarViewModel.estatusSeleccionado"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.ExplorarViewModel.Resumen">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.ExplorarViewModel.resumen"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.ExplorarViewModel.SinResultados">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.ExplorarViewModel.sinResultados"/>
+        </member>
+        <member name="M:NavegacionMaui.ViewModels.ExplorarViewModel.OnTextoBusquedaChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:NavegacionMaui.ViewModels.ExplorarViewModel.TextoBusqueda"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:NavegacionMaui.ViewModels.ExplorarViewModel.TextoBusqueda"/> is changed.</remarks>
+        </member>
+        <member name="M:NavegacionMaui.ViewModels.ExplorarViewModel.OnAreaSeleccionadaChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:NavegacionMaui.ViewModels.ExplorarViewModel.AreaSeleccionada"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:NavegacionMaui.ViewModels.ExplorarViewModel.AreaSeleccionada"/> is changed.</remarks>
+        </member>
+        <member name="M:NavegacionMaui.ViewModels.ExplorarViewModel.OnTipoSeleccionadoChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:NavegacionMaui.ViewModels.ExplorarViewModel.TipoSeleccionado"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:NavegacionMaui.ViewModels.ExplorarViewModel.TipoSeleccionado"/> is changed.</remarks>
+        </member>
+        <member name="M:NavegacionMaui.ViewModels.ExplorarViewModel.OnEstatusSeleccionadoChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:NavegacionMaui.ViewModels.ExplorarViewModel.EstatusSeleccionado"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:NavegacionMaui.ViewModels.ExplorarViewModel.EstatusSeleccionado"/> is changed.</remarks>
+        </member>
+        <member name="F:NavegacionMaui.ViewModels.ExplorarViewModel.cargarCommand">
+            <summary>The backing field for <see cref="P:NavegacionMaui.ViewModels.ExplorarViewModel.CargarCommand"/>.</summary>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.ExplorarViewModel.CargarCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:NavegacionMaui.ViewModels.ExplorarViewModel.Cargar"/>.</summary>
+        </member>
+        <member name="T:NavegacionMaui.ViewModels.InicioViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.InicioViewModel.Saludo">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.InicioViewModel.saludo"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.InicioViewModel.SinConvocatorias">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.InicioViewModel.sinConvocatorias"/>
+        </member>
+        <member name="F:NavegacionMaui.ViewModels.InicioViewModel.cargarCommand">
+            <summary>The backing field for <see cref="P:NavegacionMaui.ViewModels.InicioViewModel.CargarCommand"/>.</summary>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.InicioViewModel.CargarCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:NavegacionMaui.ViewModels.InicioViewModel.Cargar"/>.</summary>
+        </member>
+        <member name="F:NavegacionMaui.ViewModels.InicioViewModel.irAExplorarCommand">
+            <summary>The backing field for <see cref="P:NavegacionMaui.ViewModels.InicioViewModel.IrAExplorarCommand"/>.</summary>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.InicioViewModel.IrAExplorarCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:NavegacionMaui.ViewModels.InicioViewModel.IrAExplorarAsync"/>.</summary>
+        </member>
+        <member name="T:NavegacionMaui.ViewModels.LoginViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.LoginViewModel.EsModoRegistro">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.LoginViewModel.esModoRegistro"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.LoginViewModel.Nombre">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.LoginViewModel.nombre"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.LoginViewModel.Correo">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.LoginViewModel.correo"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.LoginViewModel.Contrasena">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.LoginViewModel.contrasena"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.LoginViewModel.RolSeleccionado">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.LoginViewModel.rolSeleccionado"/>
+        </member>
+        <member name="F:NavegacionMaui.ViewModels.LoginViewModel.cambiarModoCommand">
+            <summary>The backing field for <see cref="P:NavegacionMaui.ViewModels.LoginViewModel.CambiarModoCommand"/>.</summary>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.LoginViewModel.CambiarModoCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:NavegacionMaui.ViewModels.LoginViewModel.CambiarModo"/>.</summary>
+        </member>
+        <member name="F:NavegacionMaui.ViewModels.LoginViewModel.accionPrincipalCommand">
+            <summary>The backing field for <see cref="P:NavegacionMaui.ViewModels.LoginViewModel.AccionPrincipalCommand"/>.</summary>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.LoginViewModel.AccionPrincipalCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:NavegacionMaui.ViewModels.LoginViewModel.AccionPrincipalAsync"/>.</summary>
+        </member>
+        <member name="T:NavegacionMaui.ViewModels.PerfilViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.PerfilViewModel.Nombre">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.PerfilViewModel.nombre"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.PerfilViewModel.Correo">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.PerfilViewModel.correo"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.PerfilViewModel.Rol">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.PerfilViewModel.rol"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.PerfilViewModel.Inicial">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.PerfilViewModel.inicial"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.PerfilViewModel.NuevaContrasena">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.PerfilViewModel.nuevaContrasena"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.PerfilViewModel.TotalSolicitudes">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.PerfilViewModel.totalSolicitudes"/>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.PerfilViewModel.FotoRuta">
+            <inheritdoc cref="F:NavegacionMaui.ViewModels.PerfilViewModel.fotoRuta"/>
+        </member>
+        <member name="F:NavegacionMaui.ViewModels.PerfilViewModel.cargarCommand">
+            <summary>The backing field for <see cref="P:NavegacionMaui.ViewModels.PerfilViewModel.CargarCommand"/>.</summary>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.PerfilViewModel.CargarCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:NavegacionMaui.ViewModels.PerfilViewModel.Cargar"/>.</summary>
+        </member>
+        <member name="F:NavegacionMaui.ViewModels.PerfilViewModel.cambiarFotoCommand">
+            <summary>The backing field for <see cref="P:NavegacionMaui.ViewModels.PerfilViewModel.CambiarFotoCommand"/>.</summary>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.PerfilViewModel.CambiarFotoCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:NavegacionMaui.ViewModels.PerfilViewModel.CambiarFotoAsync"/>.</summary>
+        </member>
+        <member name="F:NavegacionMaui.ViewModels.PerfilViewModel.guardarCommand">
+            <summary>The backing field for <see cref="P:NavegacionMaui.ViewModels.PerfilViewModel.GuardarCommand"/>.</summary>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.PerfilViewModel.GuardarCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:NavegacionMaui.ViewModels.PerfilViewModel.GuardarAsync"/>.</summary>
+        </member>
+        <member name="F:NavegacionMaui.ViewModels.PerfilViewModel.cerrarSesionCommand">
+            <summary>The backing field for <see cref="P:NavegacionMaui.ViewModels.PerfilViewModel.CerrarSesionCommand"/>.</summary>
+        </member>
+        <member name="P:NavegacionMaui.ViewModels.PerfilViewModel.CerrarSesionCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:NavegacionMaui.ViewModels.PerfilViewModel.CerrarSesionAsync"/>.</summary>
+        </member>
+        <member name="T:NavegacionMaui.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TextoBusqueda">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TextoBusqueda" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.AreaSeleccionada">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "AreaSeleccionada" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TipoSeleccionado">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TipoSeleccionado" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.EstatusSeleccionado">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "EstatusSeleccionado" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Resumen">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Resumen" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SinResultados">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SinResultados" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Saludo">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Saludo" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SinConvocatorias">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SinConvocatorias" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.EsModoRegistro">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "EsModoRegistro" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Titulo">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Titulo" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Subtitulo">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Subtitulo" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TextoAccion">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TextoAccion" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TextoCambiarModo">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TextoCambiarModo" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Nombre">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Nombre" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Correo">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Correo" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Contrasena">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Contrasena" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.RolSeleccionado">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "RolSeleccionado" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Rol">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Rol" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Inicial">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Inicial" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.NuevaContrasena">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "NuevaContrasena" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TotalSolicitudes">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TotalSolicitudes" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.FotoRuta">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "FotoRuta" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TieneFoto">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TieneFoto" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SinFoto">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SinFoto" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.FotoSource">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "FotoSource" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TextoBusqueda">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TextoBusqueda" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.AreaSeleccionada">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "AreaSeleccionada" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TipoSeleccionado">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TipoSeleccionado" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.EstatusSeleccionado">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "EstatusSeleccionado" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Resumen">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Resumen" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SinResultados">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SinResultados" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Saludo">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Saludo" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SinConvocatorias">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SinConvocatorias" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.EsModoRegistro">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "EsModoRegistro" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Titulo">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Titulo" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Subtitulo">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Subtitulo" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TextoAccion">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TextoAccion" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TextoCambiarModo">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TextoCambiarModo" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Nombre">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Nombre" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Correo">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Correo" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Contrasena">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Contrasena" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.RolSeleccionado">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "RolSeleccionado" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Rol">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Rol" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Inicial">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Inicial" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.NuevaContrasena">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "NuevaContrasena" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TotalSolicitudes">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TotalSolicitudes" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.FotoRuta">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "FotoRuta" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TieneFoto">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TieneFoto" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SinFoto">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SinFoto" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.FotoSource">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "FotoSource" generated properties.</summary>
+        </member>
+    </members>
+</doc>
